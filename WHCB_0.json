@@ -1,0 +1,73 @@
+{
+  "name": "WINSOR HOLDINGS COMMAND BOARD",
+  "lists": [
+    {
+      "name": "GOVERNANCE SYSTEM",
+      "cards": [
+        { "name": "Winsor Holdings Charter", "desc": "Parent governance framework." },
+        { "name": "Five-Fold Legacy Doctrine System", "desc": "Symbolic + doctrinal architecture." },
+        { "name": "Identity Hierarchy Model", "desc": "Identity → Belief → Thought → Emotion → Behavior → Outcome." },
+        { "name": "Covenant Decision Filters", "desc": "Mandatory decision protocol." },
+        { "name": "Executive Mandate Register", "desc": "Tracking all executive commands." }
+      ]
+    },
+    {
+      "name": "PRODUCT ECOSYSTEM",
+      "cards": [
+        { "name": "Marriage Simulator (Tier 1–3 + Blackout)", "desc": "Scenario engine w/ progressive difficulty." },
+        { "name": "Strategic Toolkits Library", "desc": "Founder Toolkit, CEO OS, IVP, Identity OS." },
+        { "name": "Instructor Curriculum System", "desc": "Instructor packets, doctrine sheets." },
+        { "name": "Art Commerce Line", "desc": "Printables, merch, Payhip art." },
+        { "name": "Brand Asset Library", "desc": "Crests, logos, templates." }
+      ]
+    },
+    {
+      "name": "OPERATIONS ENGINE",
+      "cards": [
+        { "name": "Daily Command Cycle", "desc": "Identity Reset → MITs → Production → Revenue → Shutdown." },
+        { "name": "Weekly Review & Reset", "desc": "Sunday → Monday → Friday cadence." },
+        { "name": "12-Week Year Sprint Cycles", "desc": "Quarterly acceleration model." },
+        { "name": "Asset Production Queue", "desc": "PDFs, templates, pages." },
+        { "name": "Operational Calendar Build", "desc": "Marriage, household, business cadence." }
+      ]
+    },
+    {
+      "name": "AUTOMATION STACK",
+      "cards": [
+        { "name": "AI Asset Generator", "desc": "AI-driven production engine." },
+        { "name": "Trello Automations", "desc": "Recurring tasks, movement rules." },
+        { "name": "WordPress + Payhip Integration", "desc": "Publishing + delivery pipeline." },
+        { "name": "File Governance + Version Control", "desc": "Version tags + distribution mapping." }
+      ]
+    },
+    {
+      "name": "DOCUMENTATION SUITE",
+      "cards": [
+        { "name": "Core SOPs", "desc": "Publishing, production, governance SOPs." },
+        { "name": "Templates Folder", "desc": "Fillable PDFs + layouts." },
+        { "name": "Instructor Packet Shell", "desc": "Course infrastructure." },
+        { "name": "Fillable PDF Library", "desc": "TELOS, IVP, covenant forms." }
+      ]
+    },
+    {
+      "name": "COMMERCIALIZATION TRACK",
+      "cards": [
+        { "name": "Payhip Product Factory", "desc": "Product pipelines for each pricing tier." },
+        { "name": "WordPress Funnels", "desc": "Landing pages + flows." },
+        { "name": "Fourthwall Merch", "desc": "Prints, apparel, household." },
+        { "name": "Email Campaign Blocks", "desc": "Nurture, launch, testimonial sequences." },
+        { "name": "SEO Metadata Bank", "desc": "Keywords + metadata." }
+      ]
+    },
+    {
+      "name": "STABILIZATION (24-HOUR)",
+      "cards": [
+        { "name": "Finalize Winsor Holdings Logo", "desc": "Create embossed governance crest." },
+        { "name": "Upload Brand Identity to Canva", "desc": "Install Brand Kit v1.0." },
+        { "name": "Stand Up SOP Architecture", "desc": "Deploy folder structure." },
+        { "name": "Build Operational Rhythm", "desc": "Daily → Weekly → Monthly cadence." },
+        { "name": "Prepare Payhip Product Factory", "desc": "First product releases." }
+      ]
+    }
+  ]
+}

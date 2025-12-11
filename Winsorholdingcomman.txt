@@ -1,0 +1,186 @@
+{
+  "name": "WINSOR HOLDINGS COMMAND BOARD",
+  "defaultLists": false,
+  "lists": [
+    { "name": "GOVERNANCE SYSTEM", "pos": 1 },
+    { "name": "PRODUCT ECOSYSTEM", "pos": 2 },
+    { "name": "OPERATIONS ENGINE", "pos": 3 },
+    { "name": "AUTOMATION STACK", "pos": 4 },
+    { "name": "DOCUMENTATION SUITE", "pos": 5 },
+    { "name": "COMMERCIALIZATION TRACK", "pos": 6 },
+    { "name": "STABILIZATION (24-HOUR)", "pos": 7 }
+  ],
+  "cards": [
+    {
+      "name": "Winsor Holdings Charter",
+      "idList": "GOVERNANCE SYSTEM",
+      "desc": "Parent governance document for all brands. Establishes authority, structure, stewardship mandates, and decision filters."
+    },
+    {
+      "name": "Five-Fold Legacy Doctrine System",
+      "idList": "GOVERNANCE SYSTEM",
+      "desc": "Symbolic, spiritual, and commercial doctrine governing all Five-Fold products and teaching frameworks."
+    },
+    {
+      "name": "Identity Hierarchy Model",
+      "idList": "GOVERNANCE SYSTEM",
+      "desc": "Identity → Belief → Thought → Emotion → Behavior → Outcome. Core foundational mechanic for all curriculum."
+    },
+    {
+      "name": "Covenant Decision Filters",
+      "idList": "GOVERNANCE SYSTEM",
+      "desc": "Mandatory decision-making filters for leadership, marriage governance, and operational integrity."
+    },
+    {
+      "name": "Executive Mandate Register",
+      "idList": "GOVERNANCE SYSTEM",
+      "desc": "Tracks all standing orders, authority decisions, and governance rulings."
+    },
+
+    {
+      "name": "Marriage Simulator (Tier 1–3 + Blackout)",
+      "idList": "PRODUCT ECOSYSTEM",
+      "desc": "Master training engine with 16 / 232 / 64 scenario tiers and 3 Blackout levels."
+    },
+    {
+      "name": "Strategic Toolkits Library",
+      "idList": "PRODUCT ECOSYSTEM",
+      "desc": "Founder’s Strategic Toolkit, CEO OS, IVP, Identity OS, TELOS files, and the 12-Week Year stacks."
+    },
+    {
+      "name": "Instructor Curriculum System",
+      "idList": "PRODUCT ECOSYSTEM",
+      "desc": "Instructor packets, doctrine sheets, diagrams, metadata pages, and teaching cadences."
+    },
+    {
+      "name": "Art Commerce Line",
+      "idList": "PRODUCT ECOSYSTEM",
+      "desc": "Printable art, Fourthwall product lines, Payhip digital collections, upscaled canvases."
+    },
+    {
+      "name": "Brand Asset Library (Crests + Logos)",
+      "idList": "PRODUCT ECOSYSTEM",
+      "desc": "Heritage-style embossed crests, Norwegian-viking motif, 300-DPI assets, SVG and PNG formats."
+    },
+
+    {
+      "name": "Daily Command Cycle",
+      "idList": "OPERATIONS ENGINE",
+      "desc": "Daily execution protocol: Identity Reset → MITs → Production Window → Revenue Window → Shutdown Ritual."
+    },
+    {
+      "name": "Weekly Review & Reset",
+      "idList": "OPERATIONS ENGINE",
+      "desc": "Sunday governance check + Monday household and business council + Friday revenue audit."
+    },
+    {
+      "name": "12-Week Year Sprint Cycles",
+      "idList": "OPERATIONS ENGINE",
+      "desc": "Quarterly sprints with 3–5 strategic outcomes and timed production blocks."
+    },
+    {
+      "name": "Asset Production Queue",
+      "idList": "OPERATIONS ENGINE",
+      "desc": "PDFs, templates, graphics, curriculum, WordPress pages, Payhip thumbnails."
+    },
+    {
+      "name": "Operational Calendar Build",
+      "idList": "OPERATIONS ENGINE",
+      "desc": "Marriage rhythms, church cycles, FHE, scripture groups, business sprint schedules."
+    },
+
+    {
+      "name": "AI Asset Generator",
+      "idList": "AUTOMATION STACK",
+      "desc": "Your AI engine generates PDF, Canva templates, WordPress pages, SOPs, JSON, CSV on command."
+    },
+    {
+      "name": "Trello Automations (Power-Ups)",
+      "idList": "AUTOMATION STACK",
+      "desc": "Card movement rules, recurring tasks, due date resets, production flow automation."
+    },
+    {
+      "name": "WordPress + Payhip Integration",
+      "idList": "AUTOMATION STACK",
+      "desc": "Static pages → Payhip checkout → digital delivery pipeline."
+    },
+    {
+      "name": "File Governance + Version Control",
+      "idList": "AUTOMATION STACK",
+      "desc": "Every asset receives version number, publishing notes, and distribution channel tagging."
+    },
+
+    {
+      "name": "Core SOPs",
+      "idList": "DOCUMENTATION SUITE",
+      "desc": "Asset production SOP, Payhip publishing, WordPress deployment, Simulator release, governance SOP."
+    },
+    {
+      "name": "Templates Folder",
+      "idList": "DOCUMENTATION SUITE",
+      "desc": "Fillable PDFs, instructor packet templates, workbook maps, Trello CSV imports."
+    },
+    {
+      "name": "Instructor Packet Shell",
+      "idList": "DOCUMENTATION SUITE",
+      "desc": "Page layout, brand markings, crest watermark, structured commentary fields."
+    },
+    {
+      "name": "Fillable PDF Library",
+      "idList": "DOCUMENTATION SUITE",
+      "desc": "IVP templates, TELOS files, covenant governance forms, session guides."
+    },
+
+    {
+      "name": "Payhip Product Factory",
+      "idList": "COMMERCIALIZATION TRACK",
+      "desc": "Product creation pipeline for $47 / $97 / $297 tiers with SEO metadata and thumbnails."
+    },
+    {
+      "name": "WordPress Funnels",
+      "idList": "COMMERCIALIZATION TRACK",
+      "desc": "Landing pages, checkout flows, scenario portals, instructor program funnels."
+    },
+    {
+      "name": "Fourthwall Merch",
+      "idList": "COMMERCIALIZATION TRACK",
+      "desc": "Canvas prints, apparel, household goods, customer upsell flows."
+    },
+    {
+      "name": "Email Campaign Blocks",
+      "idList": "COMMERCIALIZATION TRACK",
+      "desc": "Nurture sequence, launch sequence, testimonial flow, scenario drip campaigns."
+    },
+    {
+      "name": "SEO Metadata Bank",
+      "idList": "COMMERCIALIZATION TRACK",
+      "desc": "Keywords, descriptions, alt-text database for all products."
+    },
+
+    {
+      "name": "Finalize Winsor Holdings Logo",
+      "idList": "STABILIZATION (24-HOUR)",
+      "desc": "Embossed, Viking/Norwegian, heritage governance crest. Output: PNG, SVG, 300 DPI."
+    },
+    {
+      "name": "Upload Brand Identity to Canva",
+      "idList": "STABILIZATION (24-HOUR)",
+      "desc": "Colors, fonts, crest, iconography uploaded into Canva Brand Kit v1.0."
+    },
+    {
+      "name": "Stand Up SOP Architecture",
+      "idList": "STABILIZATION (24-HOUR)",
+      "desc": "Create Governance, Production, Documentation, and Commercial SOP directories."
+    },
+    {
+      "name": "Build Operational Rhythm",
+      "idList": "STABILIZATION (24-HOUR)",
+      "desc": "Activate daily, weekly, monthly, and 12-week cycles."
+    },
+    {
+      "name": "Prepare Payhip Product Factory",
+      "idList": "STABILIZATION (24-HOUR)",
+      "desc": "Create your first 3 legacy products and 1 new release."
+    }
+  ]
+}

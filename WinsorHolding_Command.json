@@ -1,0 +1,53 @@
+{
+  "name": "WINSOR HOLDINGS COMMAND BOARD",
+  "lists": [
+    { "id": "list1", "name": "GOVERNANCE SYSTEM", "closed": false },
+    { "id": "list2", "name": "PRODUCT ECOSYSTEM", "closed": false },
+    { "id": "list3", "name": "OPERATIONS ENGINE", "closed": false },
+    { "id": "list4", "name": "AUTOMATION STACK", "closed": false },
+    { "id": "list5", "name": "DOCUMENTATION SUITE", "closed": false },
+    { "id": "list6", "name": "COMMERCIALIZATION TRACK", "closed": false },
+    { "id": "list7", "name": "STABILIZATION (24-HOUR)", "closed": false }
+  ],
+  "cards": [
+    { "name": "Winsor Holdings Charter", "idList": "list1", "desc": "Parent governance document for organization structure." },
+    { "name": "Five-Fold Legacy Doctrine System", "idList": "list1", "desc": "Symbolic and doctrinal system governing all Five-Fold Legacy assets." },
+    { "name": "Identity Hierarchy Model", "idList": "list1", "desc": "Identity → Belief → Thought → Emotion → Behavior → Outcome." },
+    { "name": "Covenant Decision Filters", "idList": "list1", "desc": "Decision protocols for governance and leadership integrity." },
+    { "name": "Executive Mandate Register", "idList": "list1", "desc": "Official log of executive orders and governance decisions." },
+
+    { "name": "Marriage Simulator (Tier 1–3 + Blackout)", "idList": "list2", "desc": "Training system with scenario tiers and blackout protocols." },
+    { "name": "Strategic Toolkits Library", "idList": "list2", "desc": "Founder Toolkit, CEO OS, Identity OS, TELOS, 12-Week Year systems." },
+    { "name": "Instructor Curriculum System", "idList": "list2", "desc": "Instructor packets, diagrams, teaching frameworks." },
+    { "name": "Art Commerce Line", "idList": "list2", "desc": "Printables, Fourthwall merch assets, Payhip art products." },
+    { "name": "Brand Asset Library", "idList": "list2", "desc": "Crests, logos, badges in PNG/SVG/300DPI formats." },
+
+    { "name": "Daily Command Cycle", "idList": "list3", "desc": "Identity Reset → MITs → Production → Revenue → Shutdown." },
+    { "name": "Weekly Review & Reset", "idList": "list3", "desc": "Sunday governance review, Monday council, Friday revenue audit." },
+    { "name": "12-Week Year Sprint Cycles", "idList": "list3", "desc": "Quarterly operational acceleration model." },
+    { "name": "Asset Production Queue", "idList": "list3", "desc": "PDFs, templates, graphics, curriculum, web pages." },
+    { "name": "Operational Calendar Build", "idList": "list3", "desc": "Marriage rhythms, household cycles, business cadences." },
+
+    { "name": "AI Asset Generator", "idList": "list4", "desc": "AI-driven production engine for all Winsor holdings." },
+    { "name": "Trello Automations", "idList": "list4", "desc": "Movement rules, recurring tasks, workflow automation." },
+    { "name": "WordPress + Payhip Integration", "idList": "list4", "desc": "Publishing, product delivery, funnel integration." },
+    { "name": "File Governance + Version Control", "idList": "list4", "desc": "Structured versioning and release documentation." },
+
+    { "name": "Core SOPs", "idList": "list5", "desc": "Publishing SOPs, production SOPs, governance SOP." },
+    { "name": "Templates Folder", "idList": "list5", "desc": "Fillable PDFs, instructor layouts, brand templates." },
+    { "name": "Instructor Packet Shell", "idList": "list5", "desc": "Base framework for course/instructor materials." },
+    { "name": "Fillable PDF Library", "idList": "list5", "desc": "TELOS, IVP, Covenant governance worksheets." },
+
+    { "name": "Payhip Product Factory", "idList": "list6", "desc": "Product development pipeline for $47/$97/$297 tiers." },
+    { "name": "WordPress Funnels", "idList": "list6", "desc": "Landing pages, funnel flows, program portals." },
+    { "name": "Fourthwall Merch", "idList": "list6", "desc": "Merch creation pipeline." },
+    { "name": "Email Campaign Blocks", "idList": "list6", "desc": "Launch, nurture, testimonial, follow-up sequences." },
+    { "name": "SEO Metadata Bank", "idList": "list6", "desc": "Keyword and metadata library." },
+
+    { "name": "Finalize Winsor Holdings Logo", "idList": "list7", "desc": "Create embossed Viking/Norwegian governance crest." },
+    { "name": "Upload Brand Identity to Canva", "idList": "list7", "desc": "Install brand kit v1.0." },
+    { "name": "Stand Up SOP Architecture", "idList": "list7", "desc": "Deploy all documentation categories." },
+    { "name": "Build Operational Rhythm", "idList": "list7", "desc": "Activate all execution cadences." },
+    { "name": "Prepare Payhip Product Factory", "idList": "list7", "desc": "Create first product releases." }
+  ]
+}
